@@ -1,0 +1,7 @@
+D:\.net\practice codes\ClassTests\Task1\Task\Task\bin\Debug\Task.exe.config
+D:\.net\practice codes\ClassTests\Task1\Task\Task\bin\Debug\Task.exe
+D:\.net\practice codes\ClassTests\Task1\Task\Task\bin\Debug\Task.pdb
+D:\.net\practice codes\ClassTests\Task1\Task\Task\obj\Debug\Task.csproj.AssemblyReference.cache
+D:\.net\practice codes\ClassTests\Task1\Task\Task\obj\Debug\Task.csproj.CoreCompileInputs.cache
+D:\.net\practice codes\ClassTests\Task1\Task\Task\obj\Debug\Task.exe
+D:\.net\practice codes\ClassTests\Task1\Task\Task\obj\Debug\Task.pdb
